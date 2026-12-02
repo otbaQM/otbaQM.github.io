@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Timeline & Museum Passport</title>
+    <link rel="stylesheet" href="assests/css/style.css" />
+  </head>
+  <body>
+    <div class="decorative-icons" aria-hidden="true"></div>
+
+    <h1>Timeline &amp; Museum Passport</h1>
+
+    <h2>Timeline</h2>
+
+    <p>
+      This week, I worked on finishing the timeline project. I started by
+      filling the site with real artwork data from both Baghdad and Beirut.
+      There was an issue where the artwork filenames referenced in the JSON file
+      were misleading and pointing to different image files. After a long time
+      trying to match each artwork with its right image, Marianne and I managed
+      to get them all sorted out.
+    </p>
+
+    <p>
+      Next, I spent more time on the design of the website. I started by
+      reworking the animation that reveals each artwork's information, instead of
+      showing a small preview for both countries, I thought it was better to
+      display a big preview of the artwork images.
+    </p>
+
+    <p align="center">
+      <img src="images/week11/week11-01.png" alt="Large artwork preview animation" />
+    </p>
+
+    <p>
+      To avoid any performance issues that can happen with high-resolution
+      images, I added a script that creates small, fast-loading copies for the
+      gallery. That way, the previews on the year list and on the page itself
+      only load the fast copies, and the high-resolution images only show up
+      when you click on an image.
+    </p>
+
+    <p align="center">
+      <img
+        src="images/week11/week11-02.png"
+        alt="Fast-loading gallery copies and high-resolution preview"
+      />
+    </p>
+
+    <p>Then I made a few smaller changes across the website:</p>
+
+    <ul>
+      <li>
+        <strong>Year list:</strong> when you hover over a year, the two cities'
+        artworks appear on either side. Beirut is always on the left and Baghdad
+        on the right, both at the same size, and the right-hand image never runs
+        off the bottom of the screen.
+      </li>
+      <li>
+        <strong>Language switch:</strong> moved the EN / ع switch from the
+        bottom corner into the header, and it now only appears on the year list
+        page.
+      </li>
+      <li>
+        <strong>Previous/Next buttons:</strong> these now show the full period
+        (for example "1961–1965") instead of just the starting year.
+      </li>
+    </ul>
+
+    <h2>Museum Passport</h2>
+    <p>
+      I also started working on the deck for the museum passport idea. I always
+      like having a storyline for a presentation because people naturally
+      connect with good stories, and it is the best way to grab an audience's
+      attention. Since the audience doesn't have context for the idea yet, the
+      slides themselves need to be informative for people who like reading the
+      details to follow along. For me, I love following the SCQA framework as
+      the main structure for the presentation, it starts with what everyone
+      agrees on, introduces the problem, asks the obvious question, and then
+      delivers the solution or recommendation. I also thought it was worth
+      bringing in related programs and available data, since showing real data
+      makes a big difference. For example, Dutch museums run a pass that gives
+      entry to many museums, and the result is impressive, people who carry the
+      pass tend to visit about three times as often. I think what was worth
+      mentioning too is that from my research I have not found a museum network
+      in the Gulf with the idea of a passport for their museums, so Qatar
+      Museums can be the first.
+    </p>
+
+    <p align="center">
+      <img
+        src="images/week11/week11-03.png"
+        alt="Museum passport presentation slides"
+      />
+    </p>
+  </body>
+</html>
